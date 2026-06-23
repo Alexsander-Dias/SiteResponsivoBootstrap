@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Imobiliária Prime</title>
+
+<!-- Javascript -->
+<script src="jsscript.js"></script>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="stile.css">
+
+
+</head>
+
+<body>
+
+
+<!-- MENU -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">Imobiliária Prime</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Início</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#imoveis">Imóveis</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#depoimentos">Depoimentos</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- BANNER -->
+
+     <section class="banner">
+
+<div class="container text-center">
+
+    <img src="IMG/BANNER.jpg"
+         class="img-fluid">
+
+</div>
+
+
+</section>
+
+
+<!-- CARDS -->
+
+<section id="imoveis" class="container my-5">
+
+    <h2 class="text-center mb-4">Imóveis em destaque</h2>
+
+    <div class="row">
+
+        <div class="col-lg-4 col-md-6 col-12 mb-4">
+
+            <div class="card h-100">
+
+                <img src="IMG/Imovel1.jpg" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Casa Moderna</h5>
+
+                    <p class="card-text">
+                        3 quartos e área gourmet.
+                    </p>
+
+                    <p><strong>R$ 450.000</strong></p>
+
+                    <button class="btn btn-primary w-100"
+                        onclick="selecionarImovel('Casa Moderna','IMG/imovel1.jpg','3 quartos e área gourmet.','R$ 450.000')">
+
+                        Ver detalhes
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-12 mb-4">
+
+            <div class="card h-100">
+
+                <img src="IMG/Imovel2.jpg" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Sobrado Familiar</h5>
+
+                    <p class="card-text">
+                        Excelente localização.
+                    </p>
+
+                    <p><strong>R$ 520.000</strong></p>
+
+                    <button class="btn btn-primary w-100"
+                        onclick="selecionarImovel('Sobrado Familiar','IMG/Imovel2.jpg','Excelente localização.','R$ 520.000')">
+
+                        Ver detalhes
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-12 mb-4">
+
+            <div class="card h-100">
+
+                <img src="IMG/Imovel3.jpg" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Casa Coqueiro</h5>
+
+                    <p class="card-text">
+                        Ideal para casais.
+                    </p>
+
+                    <p><strong>R$ 320.000</strong></p>
+
+                    <button class="btn btn-primary w-100"
+                        onclick="selecionarImovel('Casa Coqueiro','IMG/Imovel3.jpg','Ideal para casais.','R$ 320.000')">
+
+                        Ver detalhes
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-12 mb-4">
+
+            <div class="card h-100">
+
+                <img src="IMG/Imovel4.jpg" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Casa Confort</h5>
+
+                    <p class="card-text">
+                        Ideal para casais.
+                    </p>
+
+                    <p><strong>R$ 850.000</strong></p>
+
+                    <button class="btn btn-primary w-100"
+                        onclick="selecionarImovel('Casa Confort','IMG/Imovel4.jpg','Ideal para casais.','R$ 850.000')">
+
+                        Ver detalhes
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-12 mb-4">
+
+            <div class="card h-100">
+
+                <img src="IMG/imovel5.jpg" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Casa Compacta Escadaria</h5>
+
+                    <p class="card-text">
+                        Ideal para casais.
+                    </p>
+
+                    <p><strong>R$ 220.000</strong></p>
+
+                    <button class="btn btn-primary w-100"
+                        onclick="selecionarImovel('Casa Compacta Escadaria','IMG/Imovel5.jpg','Ideal para casais.','R$ 220.000')">
+
+                        Ver detalhes
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+        <div class="col-lg-4 col-md-6 col-12 mb-4">
+
+            <div class="card h-100">
+
+                <img src="IMG/imovel6.jpg" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Casa Compacta Minimalista</h5>
+
+                    <p class="card-text">
+                        Ideal para casais.
+                    </p>
+
+                    <p><strong>R$ 205.000</strong></p>
+
+                    <button class="btn btn-primary w-100"
+                        onclick="selecionarImovel('Casa Compacta Minimalista','IMG/Imovel6.jpg','Ideal para casais.','R$ 205.000')">
+
+                        Ver detalhes
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DEPOIMENTOS -->
+
+<section id="depoimentos" class="container my-5">
+
+    <h2 class="text-center mb-4">Depoimentos</h2>
+
+    <div class="row">
+
+        <div class="col-md-4 mb-3">
+            <div class="card p-3">
+                <p>"Atendimento excelente."</p>
+                <strong>João Silva</strong>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card p-3">
+                <p>"Encontrei minha casa rapidamente."</p>
+                <strong>Maria Souza</strong>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card p-3">
+                <p>"Ótimo suporte."</p>
+                <strong>Carlos Mendes</strong>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RODAPÉ -->
+
+<footer class="bg-dark text-white text-center p-3">
+
+    <p>Imobiliária Prime © 2026</p>
+
+</footer>
+
+</body>
+
+</html>
